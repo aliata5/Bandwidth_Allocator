@@ -1,0 +1,4 @@
+user,requested_mbps,priority
+Student_Lab,30,3
+Office,20,2
+Guest,40,1

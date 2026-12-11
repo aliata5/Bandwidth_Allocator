@@ -1,0 +1,4 @@
+user,requested_mbps,priority,allocated_mbps,unmet_mbps
+Student_Lab,30,3,25.0,5.0
+Office,20,2,16.6667,3.3333
+Guest,40,1,8.3333,31.6667
